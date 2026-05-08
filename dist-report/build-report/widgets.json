@@ -1,0 +1,177 @@
+{
+  "entrypoints": {
+    "widgets/analizar-punto/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/analizar-punto/dist/runtime/widget",
+          "names": [
+            "widgets/analizar-punto/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/analizar-punto/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/analizar-punto/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/analizar-punto/dist/setting/setting",
+          "names": [
+            "widgets/analizar-punto/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/analizar-punto/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/Control de Capas/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/Control de Capas/dist/runtime/widget",
+          "names": [
+            "widgets/Control de Capas/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/Control de Capas/src/runtime/style.css",
+            "./node_modules/css-loader/dist/runtime/api.js",
+            "./node_modules/css-loader/dist/runtime/noSourceMaps.js",
+            "./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js",
+            "./node_modules/style-loader/dist/runtime/insertBySelector.js",
+            "./node_modules/style-loader/dist/runtime/insertStyleElement.js",
+            "./node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js",
+            "./node_modules/style-loader/dist/runtime/styleDomAPI.js",
+            "./node_modules/style-loader/dist/runtime/styleTagTransform.js",
+            "./your-extensions/widgets/Control de Capas/icon.svg",
+            "./your-extensions/widgets/Control de Capas/src/config.ts",
+            "./your-extensions/widgets/Control de Capas/src/runtime/lib/style.ts",
+            "./your-extensions/widgets/Control de Capas/src/runtime/style.css",
+            "./your-extensions/widgets/Control de Capas/src/runtime/translations/default.ts",
+            "./your-extensions/widgets/Control de Capas/src/runtime/widget.tsx",
+            "./your-extensions/widgets/Control de Capas/src/version-manager.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/Control de Capas/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/Control de Capas/dist/setting/setting",
+          "names": [
+            "widgets/Control de Capas/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./jimu-ui/lib/icons/uppercase.svg",
+            "./your-extensions/widgets/Control de Capas/src/config.ts",
+            "./your-extensions/widgets/Control de Capas/src/setting/components/group-radios.tsx",
+            "./your-extensions/widgets/Control de Capas/src/setting/lib/style.ts",
+            "./your-extensions/widgets/Control de Capas/src/setting/setting.tsx",
+            "./your-extensions/widgets/Control de Capas/src/setting/translations/default.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/identificar-capas/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/identificar-capas/dist/runtime/widget",
+          "names": [
+            "widgets/identificar-capas/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/identificar-capas/src/runtime/translations/default.ts",
+            "./your-extensions/widgets/identificar-capas/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/identificar-capas/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/identificar-capas/dist/setting/setting",
+          "names": [
+            "widgets/identificar-capas/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/identificar-capas/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/leyenda/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/leyenda/dist/runtime/widget",
+          "names": [
+            "widgets/leyenda/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/leyenda/src/runtime/style.css",
+            "./node_modules/css-loader/dist/runtime/api.js",
+            "./node_modules/css-loader/dist/runtime/noSourceMaps.js",
+            "./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js",
+            "./node_modules/style-loader/dist/runtime/insertBySelector.js",
+            "./node_modules/style-loader/dist/runtime/insertStyleElement.js",
+            "./node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js",
+            "./node_modules/style-loader/dist/runtime/styleDomAPI.js",
+            "./node_modules/style-loader/dist/runtime/styleTagTransform.js",
+            "./your-extensions/widgets/leyenda/icon.svg",
+            "./your-extensions/widgets/leyenda/src/config.ts",
+            "./your-extensions/widgets/leyenda/src/runtime/lib/style.ts",
+            "./your-extensions/widgets/leyenda/src/runtime/style.css",
+            "./your-extensions/widgets/leyenda/src/runtime/translations/default.ts",
+            "./your-extensions/widgets/leyenda/src/runtime/widget.tsx",
+            "./your-extensions/widgets/leyenda/src/version-manager.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/leyenda/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/leyenda/dist/setting/setting",
+          "names": [
+            "widgets/leyenda/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./jimu-ui/lib/icons/uppercase.svg",
+            "./your-extensions/widgets/leyenda/src/config.ts",
+            "./your-extensions/widgets/leyenda/src/setting/components/group-radios.tsx",
+            "./your-extensions/widgets/leyenda/src/setting/lib/style.ts",
+            "./your-extensions/widgets/leyenda/src/setting/setting.tsx",
+            "./your-extensions/widgets/leyenda/src/setting/translations/default.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/simple/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/simple/dist/runtime/widget",
+          "names": [
+            "widgets/simple/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/simple/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    }
+  },
+  "chunks": [],
+  "errors": [],
+  "warnings": [],
+  "outputPath": "C:\\arcgis-experience-builder-1.17\\ArcGISExperienceBuilder\\client\\dist-prod",
+  "publicPath": "",
+  "version": "5.96.1"
+}

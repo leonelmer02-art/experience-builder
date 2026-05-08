@@ -1,0 +1,150 @@
+{
+  "nodes": [
+    {
+      "name": "widgets/analizar-punto/dist/runtime/widget",
+      "size": 44716
+    },
+    {
+      "name": "widgets/analizar-punto/dist/setting/setting",
+      "size": 2101
+    },
+    {
+      "name": "widgets/Control de Capas/dist/runtime/widget",
+      "size": 35719
+    },
+    {
+      "name": "widgets/Control de Capas/dist/setting/setting",
+      "size": 16178
+    },
+    {
+      "name": "widgets/identificar-capas/dist/runtime/widget",
+      "size": 18844
+    },
+    {
+      "name": "widgets/identificar-capas/dist/setting/setting",
+      "size": 1554
+    },
+    {
+      "name": "widgets/leyenda/dist/runtime/widget",
+      "size": 36195
+    },
+    {
+      "name": "widgets/leyenda/dist/setting/setting",
+      "size": 16178
+    },
+    {
+      "name": "widgets/simple/dist/runtime/widget",
+      "size": 1465
+    }
+  ],
+  "links": [
+    {
+      "source": "widgets/analizar-punto/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/analizar-punto/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/analizar-punto/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/analizar-punto/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/Control de Capas/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/Control de Capas/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/Control de Capas/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/Control de Capas/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/Control de Capas/dist/setting/setting",
+      "target": "jimu-layouts/layout-runtime"
+    },
+    {
+      "source": "widgets/Control de Capas/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/Control de Capas/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/Control de Capas/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/Control de Capas/dist/setting/setting",
+      "target": "jimu-ui/basic/color-picker"
+    },
+    {
+      "source": "widgets/identificar-capas/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/identificar-capas/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/identificar-capas/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/identificar-capas/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/leyenda/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/leyenda/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/leyenda/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/leyenda/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/leyenda/dist/setting/setting",
+      "target": "jimu-layouts/layout-runtime"
+    },
+    {
+      "source": "widgets/leyenda/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/leyenda/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/leyenda/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/leyenda/dist/setting/setting",
+      "target": "jimu-ui/basic/color-picker"
+    },
+    {
+      "source": "widgets/simple/dist/runtime/widget",
+      "target": "jimu-core/index"
+    }
+  ]
+}
